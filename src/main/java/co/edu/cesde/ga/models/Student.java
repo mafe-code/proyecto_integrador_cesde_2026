@@ -8,7 +8,7 @@ public class Student extends Person {
         super();
     }
 
-    public Student(long userId, String code, String documentNumber, String firstName, String lastName, Boolean status, String birthDate) {
+    public Student(long userId, String code, String documentNumber, String firstName) {
         super(userId, code, documentNumber, firstName, lastName, status);
         this.birthDate = birthDate;
     }
