@@ -1,18 +1,19 @@
 package co.edu.cesde.ga.models;
 
-public class Person {
+public abstract class Person  {
 
-    long userId;
-    private String code;
-    private String documentNumber;
-    private String firstName;
-    private String lastName;
-    private Boolean status;
+    protected long userId;
+    protected String code;
+    protected String documentNumber;
+    protected String firstName;
+    protected String lastName;
+    protected Boolean status;
 
-    public Person() {
+
+    protected Person() {
     }
 
-    public Person(long userId, String code, String documentNumber, String firstName, String lastName, Boolean status) {
+    public Person (long userId, String code, String documentNumber, String firstName, String lastName, Boolean status) {
         this.userId = userId;
         this.code = code;
         this.documentNumber = documentNumber;
@@ -21,13 +22,9 @@ public class Person {
         this.status = status;
     }
 
-    public long getUserId() {
-        return userId;
-    }
+    public long getUserId() {return userId;}
 
-    public void setUserId(long userId) {
-        this.userId = userId;
-    }
+    public void setUserId(long userId) {this.userId = userId;}
 
     public String getCode() {
         return code;
