@@ -35,8 +35,16 @@ public class Student extends Person {
 
     @Override
     public String toString() {
-        return "Student = " + super.toString() +
-                "birthDate='" + birthDate + '\'';
+        return "Student {"+
+                "studentId=" + StudentId +
+                ", userId=" + getUserId() +
+                ", documentNumber='" + getDocumentNumber() + '\'' +
+                ", firstName='" + getFirstName() + '\'' +
+                ", lastName='" + getLastName() + '\'' +
+                ", birthDate='" + birthDate + '\'' +
+                ", status='" + getStatus() + '\'' +
+                '}';
+
 
     }
 }
