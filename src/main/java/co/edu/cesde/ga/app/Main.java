@@ -6,12 +6,11 @@ import co.edu.cesde.ga.models.Teacher;
 public class Main {
 
     public static void main(String[] args) {
-        Teacher teacher = new Teacher(1L, null, "CC", "1122334455", "Alice", "Johnson", "ACTIVE");
+        Teacher teacher = new Teacher(1L, "CC", "1122334455", "Alice", "Johnson", true);
 
-        Student student = new Student(null, "TI", "6677889900", "Charlie", "Brown", "ACTIVE", "2000-01-01");
+        Student student = new Student(null, "TI", "6677889900", "Charlie", "Brown", true, "2000-01-01");
         student.setStudentId(1L);
 
-        System.out.println("=== DEMO FASE 1 ===");
         System.out.println(teacher);
         System.out.println(student);
     }
